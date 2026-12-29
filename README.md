@@ -4,7 +4,7 @@ Small, single-purpose tools I built for my own work, packaged so other people ca
 
 **Disclosure:** these are my own paid products. The free checklists and samples below are complete on their own — you don't need to buy anything to use them.
 
-## 1. Follow-up Automation Reliability Kit — $9.99
+## 1. Never Double-Text a Lead Again — Follow-up Automation Reliability Kit — $19
 
 For anyone whose follow-up automation double-sends, fires after a booking, or silently stops.
 
@@ -19,9 +19,9 @@ Free checklist (the short version of what's in the kit):
 
 The kit packages this as a runnable Python demo with tests (duplicate events, reply-mid-sequence, booking cancellation) plus a demo video and expected outputs, so you can see the failure modes reproduced before wiring the pattern into your own stack.
 
-👉 [Get the kit — $9.99](https://buy.stripe.com/6oUdRa4mW0fp7INbZo3Nm00)
+👉 [Get the kit — $19](https://buy.stripe.com/aFa4gAdXw2nx1kp8Nc3Nm03)
 
-## 2. Visa Requirements Dataset Snapshot — $4.99
+## 2. Visa Requirements Dataset Snapshot + Field Dictionary — $9.99
 
 A machine-readable snapshot of visa requirements: every passport × every destination (39,402 routes), with status (`visa free`, `visa on arrival`, `e-visa`, `eta`, `visa required`, `no admission`), maximum stay where an official source states one, a verified flag, the last-verified date, and the official source behind each verified row.
 
@@ -34,17 +34,23 @@ AD,Andorra,AE,United Arab Emirates,visa free,30,True,2026-10-25,https://u.ae/...
 
 Maintained alongside [visafreely.com](https://visafreely.com), where each route has a human-readable page naming its source. Visa rules change — a row is a statement about its source on its `last_verified` date; always confirm with the destination's official source before travelling.
 
-👉 [Get the dataset snapshot — $4.99](https://buy.stripe.com/00w3cw7z89PZd375B03Nm01)
+👉 [Get the dataset pack — $9.99](https://buy.stripe.com/3cI6oI2eObY7gfj1kK3Nm04)
 
-## 3. Freelance Application Email Templates (EN/JP) — $2.99
+## 3. Freelance Email Templates (EN/JP, 25 templates) — $9.99
 
-Ten short application emails (5 English, 5 Japanese) that I actually use: cold outreach, follow-up after no reply, price quote, scope clarification. They follow three rules: quote the client's own words back, offer one small verifiable first milestone, keep it under ~120 words.
+25 short emails that I actually use: cold outreach, follow-up, price quote, scope clarification/change, delivery, payment reminders, rate increases, declines — English and Japanese, with a fill-in variable table. They follow three rules: quote the client's own words back, offer one small verifiable first milestone, keep it under ~120 words.
 
 One free sample — the follow-up that doesn't sound desperate:
 
 > Hi 【name】, quick bump on 【project】 — still happy to start with 【small first step】 this week if timing works. No worries if you went another way.
 
-👉 [Get all 10 templates — $2.99](https://buy.stripe.com/8x2dRa8Dc5zJ6EJfbA3Nm02)
+👉 [Get all 25 templates — $9.99](https://buy.stripe.com/6oU14oaLk0fpd374wW3Nm05)
+
+## Bundle — Freelancer Automation Bundle $19.99
+
+All three together (kit + dataset pack + 25 templates), $38.98 separately.
+
+👉 [Get the bundle — $19.99](https://buy.stripe.com/aFa3cw2eO4vFbZ36F43Nm06)
 
 ## Questions / problems
 
